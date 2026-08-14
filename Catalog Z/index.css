@@ -1,0 +1,101 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 10px;
+}
+header span{
+    font-size: 25px;
+    color: black;
+    font-weight: bold;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    margin: 10px;
+}
+nav a:hover{
+    cursor: pointer;
+    transition: 0.5s;
+    color:rgb(61, 227, 227)
+}
+.belowheader{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120px;
+    background-color: lightblue;
+}
+.belowheader input{
+    width: 240px;
+    height: 30px;
+}
+.belowheader button{
+    background-color: rgb(54, 190, 54);
+    color: white;
+    width: 60px;
+    height: 30px;
+}
+.main{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    grid-template-rows: auto auto;
+    padding: 10px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.2);
+    width: 300px;
+}
+.card:hover{
+    cursor: pointer;
+transform: scale(1.1);
+transition: 0.7s;
+}
+.beforefooter{
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.beforefooter button{
+    width: 80px;
+    height: 30px;
+    background-color: rgb(195, 192, 192);
+    color: black;
+}
+.beforefooter button:hover{
+    cursor: pointer;
+    background-color: rgb(61, 227, 227);
+    transition: 0.6s;
+}
+footer{
+    height: 100px;
+    background-color: rgb(195, 192, 192);
+    margin-top: 20px;
+    margin-left: 90px;
+    margin-right: 90px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+}
+footer h3{
+    color: rgb(14, 144, 144);
+    font-size: 25px;
+    font-weight: bold;
+}
+footer button{
+    border: none;
+    width: 50px;
+    height: 30px;
+}
+
